@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "vca-unit")(type "KiCad")(uri "C:/Users/naoki/Dropbox/synth/projects/analog3/vca-unit/symbol-and-footprint/vca-unit.kicad_sym")(options "")(descr ""))
+)

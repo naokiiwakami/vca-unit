@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "VCA Unit")
-		(rev "1")
+		(rev "2")
 	)
 	(lib_symbols
 		(symbol "Amplifier_Operational1:TL072"
@@ -591,6 +591,128 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_01x01_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Pin"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x01_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4307,6 +4429,16 @@
 		)
 		(uuid "34be96ef-ae3b-4182-86d4-39377ba33644")
 	)
+	(label "Offset"
+		(at 181.61 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "570233cc-cb57-42a5-9558-b44a8d102912")
+	)
 	(label "diff_in+"
 		(at 186.69 139.7 0)
 		(effects
@@ -4336,6 +4468,16 @@
 			(justify left bottom)
 		)
 		(uuid "8b30020b-ffee-473e-b246-c7fa0115417c")
+	)
+	(label "Offset"
+		(at 212.09 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4f5ccde-a146-4161-987b-5913efedf15f")
 	)
 	(label "gain_bottom"
 		(at 111.76 46.99 0)
@@ -4519,7 +4661,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC857BDW1"
+		(property "Value" "BCM857BS"
 			(at 163.83 92.7099 0)
 			(effects
 				(font
@@ -4757,7 +4899,7 @@
 		(at 187.96 48.26 0)
 		(mirror y)
 		(unit 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
@@ -4832,7 +4974,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "35df8cf9-46ed-4673-b22f-03bc12221996")
 		(property "Reference" "R8"
 			(at 184.15 118.1099 0)
@@ -4844,7 +4985,7 @@
 			)
 		)
 		(property "Value" "150"
-			(at 184.15 120.6499 0)
+			(at 184.404 120.396 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5212,7 +5353,7 @@
 		(at 227.33 49.53 0)
 		(mirror y)
 		(unit 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
@@ -5363,7 +5504,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47k 0.1%"
+		(property "Value" "47k"
 			(at 204.47 147.3199 0)
 			(effects
 				(font
@@ -5434,7 +5575,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7k 0.1%"
+		(property "Value" "4.7k"
 			(at 153.67 146.0499 0)
 			(effects
 				(font
@@ -5534,6 +5675,42 @@
 			)
 		)
 		(property "Description" "2.500V Precision Micropower Shunt Voltage Reference, SOT-23"
+			(at 107.95 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "V"
+			(at 107.95 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Type" "DC"
+			(at 107.95 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 107.95 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Params" "dc=2.5"
 			(at 107.95 40.64 0)
 			(effects
 				(font
@@ -5645,7 +5822,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC857BDW1"
+		(property "Value" "BCM857BS"
 			(at 153.924 120.904 0)
 			(effects
 				(font
@@ -5654,7 +5831,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6_Handsoldering"
 			(at 153.67 127 0)
 			(effects
 				(font
@@ -6236,7 +6413,7 @@
 				)
 			)
 		)
-		(property "Value" "47k 0.1%"
+		(property "Value" "47k"
 			(at 217.17 120.65 90)
 			(effects
 				(font
@@ -6509,7 +6686,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC857BDW1"
+		(property "Value" "BCM857BS"
 			(at 140.97 92.7099 0)
 			(effects
 				(font
@@ -6628,7 +6805,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7k 0.1%"
+		(property "Value" "4.7k"
 			(at 172.72 146.0499 0)
 			(effects
 				(font
@@ -7163,7 +7340,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC857BDW1"
+		(property "Value" "BCM857BS"
 			(at 167.64 125.7299 0)
 			(effects
 				(font
@@ -7172,7 +7349,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6_Handsoldering"
 			(at 167.64 127 0)
 			(effects
 				(font
@@ -7663,6 +7840,71 @@
 			(project "vca"
 				(path "/5269b1df-490f-41ba-b60a-93c4100cb4ea"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 207.01 72.39 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f8971469-f662-4035-8e78-81ee588438fe")
+		(property "Reference" "J3"
+			(at 207.645 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 207.645 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical"
+			(at 207.01 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 207.01 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 207.01 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "de04412b-a0e7-410f-906f-e561f5fd3d97")
+		)
+		(instances
+			(project ""
+				(path "/5269b1df-490f-41ba-b60a-93c4100cb4ea"
+					(reference "J3")
 					(unit 1)
 				)
 			)
