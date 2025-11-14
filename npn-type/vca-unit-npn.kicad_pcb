@@ -4814,10 +4814,9 @@
 		(uuid "ebd29284-4beb-4285-9dcb-9e3cbe88660f")
 		(at 101.105 63.75 -90)
 		(property "Reference" "Q3"
-			(at 0.125 6.53 90)
+			(at 0.525 -3.245 90)
 			(unlocked yes)
 			(layer "B.SilkS")
-			(hide yes)
 			(uuid "02f76a6c-0015-473c-8ef3-c775469942f9")
 			(effects
 				(font
