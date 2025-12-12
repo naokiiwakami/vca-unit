@@ -3396,12 +3396,6 @@
 		(uuid "e33566b3-d3c3-4b62-91d4-e367ab4b4e06")
 	)
 	(junction
-		(at 102.87 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "edc80281-e794-448c-8050-7db3f3fdc151")
-	)
-	(junction
 		(at 220.98 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3555,16 +3549,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 41.91) (xy 102.87 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26fc807b-a9e0-49a1-b3ac-f1017cefcb3b")
-	)
-	(wire
-		(pts
 			(xy 143.51 57.15) (xy 153.67 57.15)
 		)
 		(stroke
@@ -3695,7 +3679,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 55.88) (xy 102.87 54.61)
+			(xy 102.87 52.07) (xy 102.87 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3762,16 +3746,6 @@
 			(type default)
 		)
 		(uuid "5c35a98f-2dbe-4110-a0b8-6ac4ac79be22")
-	)
-	(wire
-		(pts
-			(xy 118.11 50.8) (xy 118.11 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c58c171-c1c7-4135-9505-e481537dc42a")
 	)
 	(wire
 		(pts
@@ -3975,16 +3949,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 54.61) (xy 102.87 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8592c2f-12e5-448f-a82b-098c58c795e0")
-	)
-	(wire
-		(pts
 			(xy 149.86 144.78) (xy 151.13 144.78)
 		)
 		(stroke
@@ -4122,26 +4086,6 @@
 			(type default)
 		)
 		(uuid "d057f56f-1045-453b-be1b-a9993e701d88")
-	)
-	(wire
-		(pts
-			(xy 102.87 52.07) (xy 102.87 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0847563-69ef-4ea1-829c-05f02b24e4ab")
-	)
-	(wire
-		(pts
-			(xy 118.11 45.72) (xy 118.11 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e40200a2-d8d8-4ba3-9dae-3d020b9ad63a")
 	)
 	(wire
 		(pts
@@ -4383,7 +4327,7 @@
 		)
 		(uuid "8af10961-65ee-4867-8504-4e43e2ea3897")
 	)
-	(label "gain_bottom"
+	(label "gain_top"
 		(at 160.02 78.74 0)
 		(effects
 			(font
@@ -4393,7 +4337,7 @@
 		)
 		(uuid "8b30020b-ffee-473e-b246-c7fa0115417c")
 	)
-	(label "gain_bottom"
+	(label "gain_top"
 		(at 99.06 41.91 180)
 		(effects
 			(font
@@ -5991,22 +5935,22 @@
 			)
 		)
 		(pin "3"
-			(uuid "0ba2bcb0-eab2-4880-a22d-d78412a8d21b")
+			(uuid "0ba2bcb0-eab2-4880-a22d-d78412a8d21c")
 		)
 		(pin "1"
-			(uuid "dbd0cc78-130b-409e-9cbc-3446e3e7df1b")
+			(uuid "dbd0cc78-130b-409e-9cbc-3446e3e7df1c")
 		)
 		(pin "6"
-			(uuid "f011c236-cfe3-4074-a06f-09991a564d3e")
+			(uuid "f011c236-cfe3-4074-a06f-09991a564d3f")
 		)
 		(pin "4"
-			(uuid "d107701d-6722-4b85-85d5-72fe62a6f2ff")
+			(uuid "d107701d-6722-4b85-85d5-72fe62a6f300")
 		)
 		(pin "2"
-			(uuid "ebc85315-8e9f-4f8b-b668-072f83f7deaa")
+			(uuid "ebc85315-8e9f-4f8b-b668-072f83f7deab")
 		)
 		(pin "5"
-			(uuid "a40a2951-5a5c-4e12-871a-885d3f996799")
+			(uuid "a40a2951-5a5c-4e12-871a-885d3f99679a")
 		)
 		(instances
 			(project ""
@@ -6277,77 +6221,6 @@
 			(project "analog3.vca"
 				(path "/5269b1df-490f-41ba-b60a-93c4100cb4ea"
 					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 118.11 48.26 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7270bfcf-3efb-4715-8df0-ab7f539c7951")
-		(property "Reference" "C1"
-			(at 115.57 46.9962 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2u"
-			(at 115.57 49.5362 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 118.11 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 118.11 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 118.11 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "f108078e-9e37-4dc9-9b3c-c199b150270e")
-		)
-		(pin "1"
-			(uuid "762131a7-5496-4eec-bae0-be7638a9dfd4")
-		)
-		(instances
-			(project ""
-				(path "/5269b1df-490f-41ba-b60a-93c4100cb4ea"
-					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -6834,7 +6707,7 @@
 		(lib_id "Amplifier_Operational1:TL072")
 		(at 81.28 124.46 0)
 		(mirror x)
-		(unit 2)
+		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -6947,7 +6820,7 @@
 			(project ""
 				(path "/5269b1df-490f-41ba-b60a-93c4100cb4ea"
 					(reference "U1")
-					(unit 2)
+					(unit 1)
 				)
 			)
 		)
@@ -7231,7 +7104,7 @@
 		(lib_id "Amplifier_Operational1:TL072")
 		(at 210.82 101.6 0)
 		(mirror x)
-		(unit 1)
+		(unit 2)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -7345,7 +7218,7 @@
 			(project ""
 				(path "/5269b1df-490f-41ba-b60a-93c4100cb4ea"
 					(reference "U1")
-					(unit 1)
+					(unit 2)
 				)
 			)
 		)
