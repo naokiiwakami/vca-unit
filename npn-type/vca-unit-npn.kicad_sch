@@ -5063,7 +5063,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
+		(property "Footprint" "Synth:SOT-323_SC-70"
 			(at 104.14 122.555 0)
 			(effects
 				(font
@@ -5897,7 +5897,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Synth:SOT-363_SC-70-6_ORIG"
 			(at 139.7 142.24 0)
 			(effects
 				(font
@@ -7364,7 +7364,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Synth:SOT-363_SC-70-6_ORIG"
 			(at 162.56 142.24 0)
 			(effects
 				(font
