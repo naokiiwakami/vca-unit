@@ -29,4 +29,4 @@ If smaller offset is required, put a trimmer pot to the opposite side of the inp
 The repository includes KiCad project files, along with the symbol and footprint for the unit.
 
 The schematic:
-<img src="docs/vca-unit.svg" alt="vca-unit-schematic" width="100%" />
+<img src="docs/vca-unit-npn.svg" alt="vca-unit-schematic" width="100%" />
