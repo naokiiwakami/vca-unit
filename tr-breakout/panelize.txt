@@ -1,0 +1,1 @@
+kikit panelize --layout "grid; rows: 10; cols: 8; space: 2mm" --tabs "fixed; width: 2mm" --cuts "mousebites; drill: 0.5mm; spacing: 1mm; offset: -0.25mm; prolong: -0.5mm" --post "millradius: 1mm" tr-breakout.kicad_pcb panelized\tr-breakout-panelized.kicad_pcb

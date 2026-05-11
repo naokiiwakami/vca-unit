@@ -2,27 +2,27 @@
 	(version 20241209)
 	(generator "kicad_symbol_editor")
 	(generator_version "9.0")
-	(symbol "VCA"
+	(symbol "VCA-Unit-V3"
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(property "Reference" "U"
-			(at -1.524 5.08 0)
+			(at -1.524 6.096 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "VCA"
-			(at 0.254 -5.08 0)
+		(property "Value" "A3 VCA"
+			(at 0 -6.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "vca-unit:VCA"
+		(property "Footprint" "vca-unit:VCA-Unit-V3"
 			(at 0 0 0)
 			(effects
 				(font
@@ -49,10 +49,10 @@
 				(hide yes)
 			)
 		)
-		(symbol "VCA_0_1"
+		(symbol "VCA-Unit-V3_0_1"
 			(rectangle
-				(start -6.35 3.81)
-				(end 6.35 -3.81)
+				(start -6.35 5.08)
+				(end 6.35 -5.08)
 				(stroke
 					(width 0)
 					(type default)
@@ -63,19 +63,7 @@
 			)
 			(polyline
 				(pts
-					(xy -3.4304 0) (xy 0 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.1639 2.5329) (xy 0 2.54)
+					(xy -2.1639 3.8029) (xy -0.0128 3.8052)
 				)
 				(stroke
 					(width 0)
@@ -87,7 +75,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 1.9068)
+					(xy -2.1115 1.1543) (xy -0.6224 1.1555)
 				)
 				(stroke
 					(width 0)
@@ -99,7 +87,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 1.8944) (xy -0.9063 0.7521) (xy 0.9436 0.7521) (xy 0.0124 1.882)
+					(xy -1.27 -1.27) (xy 0.6502 -1.2692)
 				)
 				(stroke
 					(width 0)
@@ -111,7 +99,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 0) (xy 0 0.7273)
+					(xy -0.6283 1.179) (xy -0.6277 1.7377)
 				)
 				(stroke
 					(width 0)
@@ -123,7 +111,43 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -2.54) (xy 1.27 -2.54) (xy 1.27 1.27) (xy 1.27 1.3473) (xy 0.4587 1.3473)
+					(xy -0.0064 3.0345) (xy -1.2764 1.7645) (xy 1.2636 1.7645) (xy -0.0064 3.0345)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 3.81) (xy 0 3.0345)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.6791 -1.2692) (xy 0.6808 1.6986)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.7809 -1.2355) (xy 1.5109 -1.2355) (xy 1.5109 2.4114) (xy 0.6727 2.4114)
 				)
 				(stroke
 					(width 0)
@@ -134,9 +158,9 @@
 				)
 			)
 		)
-		(symbol "VCA_1_1"
+		(symbol "VCA-Unit-V3_1_1"
 			(pin output line
-				(at -8.89 2.54 0)
+				(at -8.89 3.81 0)
 				(length 2.54)
 				(name "Out"
 					(effects
@@ -154,9 +178,9 @@
 				)
 			)
 			(pin input line
-				(at -8.89 0 0)
+				(at -8.89 1.27 0)
 				(length 2.54)
-				(name "In"
+				(name "In+"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -171,10 +195,10 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -8.89 -2.54 0)
+			(pin input line
+				(at -8.89 -1.27 0)
 				(length 2.54)
-				(name "V-"
+				(name "In-"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -190,9 +214,45 @@
 				)
 			)
 			(pin power_in line
-				(at 8.89 2.54 180)
+				(at -8.89 -3.81 0)
+				(length 2.54)
+				(name "V-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 8.89 3.81 180)
 				(length 2.54)
 				(name "V+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 8.89 1.27 180)
+				(length 2.54)
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -207,26 +267,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 8.89 0 180)
-				(length 2.54)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at 8.89 -2.54 180)
+				(at 8.89 -1.27 180)
 				(length 2.54)
 				(name "CV"
 					(effects
@@ -235,7 +277,7 @@
 						)
 					)
 				)
-				(number "4"
+				(number "5"
 					(effects
 						(font
 							(size 1.27 1.27)
